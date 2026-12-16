@@ -67,6 +67,23 @@ The `StarkZap` accepts configuration through a single options object. You can us
       chainId: ChainId.MAINNET,
     });
     ```
+    
+    ### Using NOWNodes
+
+    You can also use [NOWNodes](https://nownodes.io/nodes/starknet-strk)
+    as your Starknet mainnet RPC provider.
+
+    ```typescript
+    import { StarkZap, ChainId } from "starkzap";
+
+    const sdk = new StarkZap({
+      rpcUrl: "https://starknet.nownodes.io/YOUR_API_KEY",
+      chainId: ChainId.MAINNET,
+    });
+    ```
+
+    For available RPC methods and authentication details, see the
+    [NOWNodes Starknet API documentation](https://docs.nownodes.io/strk/).
 
     <Note>
       `rpcUrl` and `chainId` override values from `network` if both are provided.
