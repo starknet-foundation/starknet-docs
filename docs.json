@@ -1180,11 +1180,6 @@
       "discord": "https://discord.gg/starknet-community"
     }
   },
-  "integrations": {
-    "ga4": {
-        "measurementId": "G-WY42TERK5P"
-    }
-  },
   "redirects": [
     {
       "source": "/build/starkzap/confidential",
